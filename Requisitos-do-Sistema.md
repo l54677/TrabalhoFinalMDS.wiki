@@ -9,7 +9,7 @@ e presença de varanda.
 1.  Verificar quais os quartos que necessitam de manutenção e o tipo de manutenção
 requerida (limpeza, reparos, etc.).
 2. Registar manutenções realizadas.
-* • O sistema deve suportar a gestão de reservas:
+*  O sistema deve suportar a gestão de reservas:
 1. Registar a ocupação de quartos.
 2.  Associar cada estadia a um registo de ocorrências, como queixas ou comportamentos inapropriados.
 3. Sugerir quartos para reservas, tendo em conta:
