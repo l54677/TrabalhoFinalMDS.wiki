@@ -92,6 +92,11 @@ O diagrama organiza e simplifica o processo de coleta de feedback dos clientes. 
 
 [Diagrama de Atividades](Diagrama-de-Atividades)
 
+# **Conclusão**
+
+O sistema "The Hotel" foi projetado para otimizar a gestão de hotéis, oferecendo funcionalidades robustas para a administração de quartos, manutenções, reservas e ocorrências dos hóspedes. Através de uma arquitetura explicita e um fluxo claro de operações, o sistema atende às necessidades de gestores, funcionários e hóspedes, garantindo eficiência e organização.
+
+Os diagramas fornecidos (use cases, sequência, classes e atividades) foram fundamentais para estruturar o desenvolvimento, facilitando a implementação e validação das funcionalidades. O resultado é um sistema completo, capaz de auxiliar a gestão hoteleira e proporcionar uma melhor experiência aos hóspedes.
 
 
 
