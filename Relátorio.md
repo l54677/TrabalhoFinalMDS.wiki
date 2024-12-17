@@ -68,6 +68,7 @@ O diagrama de casos de uso representa as interações entre os atores (utilizado
 
 O diagrama de sequência ilustra o fluxo de mensagens entre os atores e as partes do sistema ao longo do tempo. Este mostra como as ações acontecem e em qual ordem, ajudando a visualizar o comportamento dinâmico do sistema.
 
+
 [Diagrama de Sequência](Diagrama-de-Sequência)
 
 
