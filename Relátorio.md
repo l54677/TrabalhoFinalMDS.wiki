@@ -51,8 +51,8 @@ Durante a estadia, podem surgir problemas ou comportamentos inadequados por part
 ## **Registo de Avaliações**
 Após o término da estadia, os hóspedes têm até 1 mês para registrar uma avaliação, incluindo comentários e uma nota. Essa funcionalidade é essencial para medir a satisfação dos clientes e identificar possíveis melhorias nos serviços oferecidos pelo hotel.
 
-# **Requisitos do Sistema**
+##**Requisitos do Sistema**
 [Requisitos do Sistema](Requisitos-do-Sistema) 
 
-# **Requisitos de Utilizador**
+##**Requisitos de Utilizador**
 [Requisitos de Utilizador](Requisitos-de-Utilizador) 
