@@ -80,6 +80,13 @@ No diagrama de sequência, observa-se o fluxo de operações para realizar uma r
 
 [Diagrama de Sequência](Diagrama-de-Sequência)
 
+## **Diagrama de Classes**
+O diagrama de classes representa a estrutura estática do sistema, mostrando as classes, os atributos, os métodos e os relacionamentos entre elas. Este define a arquitetura do sistema, facilitando a organização dos dados e funcionalidades, servindo como base para o desenvolvimento de software orientado a objetos.
+
+[Diagrama de Classes](Diagrama-de-Classes)
+
+
+
 
 
 
