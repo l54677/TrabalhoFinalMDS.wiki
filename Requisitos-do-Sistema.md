@@ -5,7 +5,7 @@
 tipo de vista (serra ou mar), presença de cozinha, número de casas de banho
 e presença de varanda.
 3. Alterar as características dos quartos a qualquer momento.
-* **O sistema deve permitir gestão de manutenção**:
+* **O sistema deve permitir gestão de manutenção:**
 1.  Verificar quais os quartos que necessitam de manutenção e o tipo de manutenção
 requerida (limpeza, reparos, etc.).
 2. Registar manutenções realizadas.
