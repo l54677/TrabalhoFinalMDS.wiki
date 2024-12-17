@@ -59,4 +59,9 @@ Após o término da estadia, os hóspedes têm até 1 mês para registrar uma av
 ## **Requisitos de Utilizador**
 [Requisitos de Utilizador](Requisitos-de-Utilizador) 
 
-## Diagrama de Casos de Uso
+## **Diagrama de Use Cases**
+O diagrama de casos de uso representa as interações entre os atores (utilizadores do sistema) e as funcionalidades do sistema. Este ilustra o que o sistema faz do ponto de vista do utilizador e ajuda a identificar os requisitos funcionais.
+
+[Diagrama de Use Cases](Diagrama-de-Use-Cases
+)
+
