@@ -53,3 +53,5 @@ Após o término da estadia, os hóspedes têm até 1 mês para registrar uma av
 
 
 [Requisitos do Sistema](Requisitos-do-Sistema) 
+
+[Requisitos do Utilizador](Requisitos-do-Utilizador) 
