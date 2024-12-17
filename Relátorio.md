@@ -85,6 +85,17 @@ O diagrama de classes representa a estrutura estática do sistema, mostrando as 
 
 [Diagrama de Classes](Diagrama-de-Classes)
 
+## **Diagrama de Atividades**
+O diagrama de atividades apresenta a hipótese de o cliente querer avaliar a sua estadia no hotel. O processo começa quando o cliente sai do hotel e realiza o checkout, se o cliente deseja avaliar responde a 3 questões tendo depois a hipótese de um comentário sobre o custo-benefício ao hotel e posteriormente deixar algum tipo de sugestão.
+
+O diagrama organiza e simplifica o processo de coleta de feedback dos clientes. Assegura que todas as áreas principais do hotel (atendimento, limpeza, conforto) sejam avaliadas, enquanto dá a oportunidade de deixar comentários e sugestões adicionais.
+
+[Diagrama de Atividades](Diagrama-de-Atividades)
+
+
+
+
+
 
 
 
