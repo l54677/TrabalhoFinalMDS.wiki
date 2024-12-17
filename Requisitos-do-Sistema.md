@@ -17,7 +17,7 @@ requerida (limpeza, reparos, etc.).
   Tipologia dos quartos.
   Datas de entrada e saída.
 4. Permitir a confirmação imediata de reservas.
-* ** O sistema deve permitir o registo de hóspedes:**
+* **O sistema deve permitir o registo de hóspedes:**
 1.  Registar dados pessoais dos hóspedes.
 *  **O sistema deve suportar avaliações de estadias:**
 1.  Permitir que os hóspedes registrem avaliações até 1 mês após a estadia.
