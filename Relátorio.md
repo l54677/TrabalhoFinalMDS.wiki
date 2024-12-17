@@ -66,7 +66,16 @@ O diagrama de casos de uso representa as interações entre os atores (utilizado
 
 ## **Diagrama de Sequência**
 
-O diagrama de sequência ilustra o fluxo de mensagens entre os atores e as partes do sistema ao longo do tempo. Este mostra como as ações acontecem e em qual ordem, ajudando a visualizar o comportamento dinâmico do sistema.
+O diagrama de sequência ilustra o fluxo de mensagens entre os atores e as partes do sistema ao longo do tempo. Este mostra como as ações acontecem e em qual ordem, ajudando a visualizar o comportamen1. to dinâmico do sistema.
+
+No diagrama de sequência, observa-se o fluxo de operações para realizar uma reserva:
+
+1. Hóspede inicia o processo com a ação realizarReserva.
+2. O Gestor confirma a reserva com a ação confirmarReserva.
+3. O sistema envia uma sugestão de quarto ao Quarto com o método sugerirQuarto.
+4. O objeto Quarto atualiza as informações através da operação setDetalhes.
+5. O sistema retorna os detalhes do quarto com a operação getDetalhes.
+6. O status da reserva é confirmado e devolvido ao hóspede.
 
 
 [Diagrama de Sequência](Diagrama-de-Sequência)
