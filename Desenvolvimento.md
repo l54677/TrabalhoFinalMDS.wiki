@@ -1,7 +1,7 @@
 # Desenvolvimento
 O desenvolvimento do sistema "The Hotel" foi baseado em uma abordagem estruturada, utilizando diagramas que garantem uma visão clara das funcionalidades, interações e estrutura de dados. O objetivo central foi criar uma solução que integrasse as principais operações do hotel, facilitando a vida dos gestores, funcionários e hóspedes. A seguir, detalham-se as principais funcionalidades e como o sistema foi organizado.
 
-**## Gestão de Quartos**
+## **Gestão de Quartos**
 Uma das principais funcionalidades do sistema é a gestão completa dos quartos. Apenas o gestor pode criar, editar ou remover quartos, permitindo especificar características detalhadas, como:
 
 1. Capacidade máxima de hóspedes
@@ -12,7 +12,7 @@ Uma das principais funcionalidades do sistema é a gestão completa dos quartos.
 6. Presença de varanda
 O sistema possibilita que qualquer uma dessas propriedades seja alterada a qualquer momento, oferecendo flexibilidade para adaptar os quartos conforme as necessidades do hotel. Além disso, os gestores têm acesso a informações sobre a ocupação dos quartos, garantindo um controle preciso e organizado.
 
-**## Gestão de Manutenção**
+## **Gestão de Manutenção**
 A gestão da manutenção é uma funcionalidade essencial que permite ao gestor e aos funcionários monitorar e registrar os serviços necessários nos quartos. Por meio do sistema, é possível:
 
 1. Identificar quartos que necessitam de manutenção.
@@ -20,7 +20,7 @@ A gestão da manutenção é uma funcionalidade essencial que permite ao gestor 
 3. Registrar a manutenção realizada e atualizar o status do quarto.
  Essas informações permitem um acompanhamento constante do estado dos quartos, garantindo que estejam sempre em condições adequadas para receber hóspedes.
 
-# **Gestão de Reservas**
+## **Gestão de Reservas**
 O sistema inclui um módulo completo para a gestão de reservas, possibilitando que gestores, funcionários e hóspedes interajam com ele. As principais funcionalidades são:
 
 1. Registrar reservas: Os hóspedes podem realizar reservas diretamente no sistema, mas estas devem ser confirmadas pelo gestor ou funcionário.
@@ -28,7 +28,7 @@ O sistema inclui um módulo completo para a gestão de reservas, possibilitando 
 3. Confirmar reservas: Após a sugestão, as reservas podem ser aceitas e confirmadas no sistema, atualizando automaticamente o status de ocupação dos quartos.
 Essa funcionalidade proporciona uma visão clara da disponibilidade dos quartos e otimiza a utilização do espaço, evitando conflitos ou sobreposições de reservas.
 
-**# Registo de Ocorrências**
+## **Registo de Ocorrências**
 Durante a estadia, podem surgir problemas ou comportamentos inadequados por parte dos hóspedes. O sistema possibilita o registro dessas ocorrências, que ficam associadas ao histórico de cada hóspede. As ocorrências podem ser registradas tanto pelo gestor quanto pelos funcionários. Isso permite:
 
 1. Monitorar o comportamento dos hóspedes.
